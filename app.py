@@ -355,7 +355,7 @@ elif page == "Ask DevDocs":
     if client is None:
         st.error("Groq API key is missing. Add GROQ_API_KEY to Streamlit Secrets or your environment variables.")
         st.code('GROQ_API_KEY = "your_groq_api_key"', language="toml")
-    model_name = st.selectbox("Groq model", ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"], index=0)
+    model_name = st.selectbox("Groq model", ["openai/gpt-oss-120b", "openai/gpt-oss-20b"], index=0)
     for message in st.session_state.chat_history:
         with st.chat_message(message["role"]):
             st.markdown(message["content"])
